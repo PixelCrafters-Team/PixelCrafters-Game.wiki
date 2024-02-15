@@ -32,6 +32,7 @@ Componentes do time:
 * Caroline Souza Camargo
 * Gabriela Ribeiro
 * Yasmin Souza Camargo
+
 Abaixo estão as funções atribuídas a cada membro do time:
 * Desenvolvimento de Mecânicas de Jogo: Bianca e Yasmin serão responsáveis por projetar e implementar as mecânicas de jogo, enquanto Caroline contribuirá com sugestões para garantir que as mecânicas estejam alinhadas com o estilo visual do jogo.
 * Design e Criação de Níveis: Yasmin liderará o design dos níveis, com contribuições de Caroline para a criação dos elementos visuais dos cenários. Bianca e Gabriela serão responsáveis por garantir a integração técnica dos níveis no jogo, programando funcionalidades como detecção de colisão e interação de objetos.
