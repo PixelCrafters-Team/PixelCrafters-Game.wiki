@@ -16,3 +16,7 @@ Além disso, iremos utilizar do site GDRequest e Godot Docs para nos guiar com o
 4. GIMP: Uma poderosa ferramenta de edição de imagens de código aberto.
 5. Github: Uma plataforma de hospedagem de código-fonte e colaboração em projetos de software utilizando o sistema de controle de versão Git.
 6. Audacity: Um software de edição de áudio gratuito e de código aberto, adequado para gravação, edição e mixagem de áudio.
+
+# Ferramentas de Arte
+1. Photoshop: Programa de edição gráfica que permite manipular imagens usando diversas ferramentas, como pincel, preenchimento, carimbo clone e rotação de objetos 3D. Uso previsto para criação e manipulação de texturas e aparência de objetos.
+2. Audacity: Editor de áudio para gravação, edição e mixagem de áudio. Uso previsto para edição, mixagem e gravação de efeitos sonoros e falas para o jogo.
