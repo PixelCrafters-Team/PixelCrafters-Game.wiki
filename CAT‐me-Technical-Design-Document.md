@@ -19,4 +19,23 @@ Além disso, iremos utilizar do site GDRequest e Godot Docs para nos guiar com o
 
 # Ferramentas de Arte
 1. Photoshop: Programa de edição gráfica que permite manipular imagens usando diversas ferramentas, como pincel, preenchimento, carimbo clone e rotação de objetos 3D. Uso previsto para criação e manipulação de texturas e aparência de objetos.
-2. Audacity: Editor de áudio para gravação, edição e mixagem de áudio. Uso previsto para edição, mixagem e gravação de efeitos sonoros e falas para o jogo.
+2. Aseprite: Ferramenta de criação de arte em pixel art, conhecida por sua interface intuitiva e recursos especializados para animação. Uso previsto para criação de animações detalhadas de personagens e objetos, bem como para criação de elementos de cenário em pixel art.
+3. Canva: Plataforma de design gráfico online que oferece uma ampla variedade de ferramentas e recursos para criar documentos visuais, como apresentações, infográficos e documentos de design. Usado para criar documentos visuais relacionados ao jogo, como o Game Design Document (GDD), o Pitch e o Trailer. Ele oferece modelos e recursos para facilitar a criação de materiais visuais de alta qualidade, alinhados com a identidade visual do jogo.
+4. Audacity: Editor de áudio para gravação, edição e mixagem de áudio. Uso previsto para edição, mixagem e gravação de efeitos sonoros e falas para o jogo.
+5. Freesound: Plataforma online que oferece uma ampla variedade de músicas e efeitos sonoros. Essa plataforma será explorada para complementar a criação de arte e áudio originais do jogo.
+
+# Time de desenvolvimento
+
+O time de desenvolvimento do jogo Pixelvile é composto por quatro membros, cada um desempenhando um papel crucial no processo de criação do jogo. 
+Componentes do time:
+* Bianca Beppler Dullius
+* Caroline Souza Camargo
+* Gabriela Ribeiro
+* Yasmin Souza Camargo
+Abaixo estão as funções atribuídas a cada membro do time:
+* Desenvolvimento de Mecânicas de Jogo: Bianca e Yasmin serão responsáveis por projetar e implementar as mecânicas de jogo, enquanto Caroline contribuirá com sugestões para garantir que as mecânicas estejam alinhadas com o estilo visual do jogo.
+* Design e Criação de Níveis: Yasmin liderará o design dos níveis, com contribuições de Caroline para a criação dos elementos visuais dos cenários. Bianca e Gabriela serão responsáveis por garantir a integração técnica dos níveis no jogo, programando funcionalidades como detecção de colisão e interação de objetos.
+* Criação de Arte Pixelada: Caroline será encarregada da criação de todos os sprites e elementos visuais pixelados do jogo, trabalhando em colaboração com Yasmin para garantir que os níveis sejam visualmente coesos e atraentes.
+* Composição de Música e Efeitos Sonoros: Gabriela será responsável pela composição da trilha sonora do jogo, capturando a atmosfera futurista e tecnológica da cidade de Pixelvile. Além disso, ela criará efeitos sonoros para ações e eventos específicos do jogo, com feedback de Bianca para garantir que a música e os sons sejam integrados de forma eficaz no jogo.
+* Testes e Resolução de Bugs: Todos os membros do time de desenvolvimento participarão dos testes do jogo, identificando bugs e sugerindo melhorias. Bianca coordenará os testes e garantirá que os problemas sejam resolvidos, enquanto Caroline e Yasmin fornecerão feedback sobre a jogabilidade e a estética dos níveis. Gabriela testará a integração dos efeitos sonoros e da música no jogo.
+* Documentação e Wiki: Todos os membros revisarão e atualizarão a documentação regularmente e garantir que ela esteja sempre atualizada.
