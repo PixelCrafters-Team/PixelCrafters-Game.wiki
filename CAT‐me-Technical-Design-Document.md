@@ -40,3 +40,16 @@ Abaixo estão as funções atribuídas a cada membro do time:
 * Composição de Música e Efeitos Sonoros: Gabriela será responsável pela composição da trilha sonora do jogo, capturando a atmosfera futurista e tecnológica da cidade de Pixelvile. Além disso, ela criará efeitos sonoros para ações e eventos específicos do jogo, com feedback de Bianca para garantir que a música e os sons sejam integrados de forma eficaz no jogo.
 * Testes e Resolução de Bugs: Todos os membros do time de desenvolvimento participarão dos testes do jogo, identificando bugs e sugerindo melhorias. Bianca, Caroline e Yasmin fornecerão feedback sobre a jogabilidade e a estética dos níveis. Gabriela testará a integração dos efeitos sonoros e da música no jogo.
 * Documentação e Wiki: Todos os membros revisarão e atualizarão a documentação regularmente e garantir que ela esteja sempre atualizada.
+
+# Objetos 2D
+
+* Mapa: o mundo do jogo contém dois objetos que constituem o mapa da partida, sendo eles o centro de pesquisa e a praça central.
+* Objetos do mapa: São os elementos estáticos do jogo. No nosso jogo teremos árvores, arbustos, bancos e pedras que serão objetos colocados na praça central; e teremos paredes, mesas, cadeiras, escadas e portais de teletransporte como objetos 2D que serão parte do centro de pesquisa. 
+
+///// pegar imagens dos mapas e onde vai ficar cada obj
+//// pegar img dos personagens
+
+* Personagens: Estes são os elementos dinâmicos do jogo e que podem percorrer o mapa e colidir/interagir com outros objetos/personagens do mapa. A quantidade de objetos do tipo personagem pode váriar de 5 a 10 por partida. Há 4 variações de objetos do tipo personagem, sendo eles: Bola de pelos (gato malhado), Sombra (gato preto), Ronronante (gato amarelo) e Cachorro (cachorro caramelo). Cada um desses personagens possui uma habilidade especial (consultar GDD para mais informações sobre habilidades).
+
+# Detecção de colisão
+
