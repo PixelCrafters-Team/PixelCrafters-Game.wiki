@@ -48,8 +48,9 @@ Abaixo estão as funções atribuídas a cada membro do time:
 
 # Detecção de colisão
 
-Detecção de colisão será feita em todos os personagens. Para os personagem que são cachorros, ao detectar colisão com algum dos personagem gatos a habilidade de congelar deverá ser ativada.
+Detecção de colisão será feita em todos os personagens. Para os personagem que são cachorros, ao detectar colisão com algum dos personagem que são gatos, a habilidade de congelar deverá ser ativada.
 As áreas de colisão do Mapa estão representadas nas imagens abaixo, sendo as àreas em vermelho representando os objetos do mapa e as áreas em verde representando paredes. Em roxo são locais de inicio de partida ou zonas de teletransporte.
+
 ![Pixel Crafters (1)](https://github.com/PixelCrafters-Team/PixelCrafters-Game/assets/53908180/6ea01fda-b984-4690-baed-df68af9c0064)
 ![Pixel Crafters](https://github.com/PixelCrafters-Team/PixelCrafters-Game/assets/53908180/61b22bd5-e444-4396-a521-28bd38198064)
 
