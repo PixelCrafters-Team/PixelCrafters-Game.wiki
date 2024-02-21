@@ -44,14 +44,13 @@ Abaixo estão as funções atribuídas a cada membro do time:
 # Objetos 2D
 
 * Mapa: o mundo do jogo contém dois objetos que constituem o mapa da partida, sendo eles o centro de pesquisa e a praça central.
-* Objetos do mapa: São os elementos estáticos do jogo. No nosso jogo teremos árvores, arbustos, bancos e pedras que serão objetos colocados na praça central; e teremos paredes, mesas, cadeiras, escadas e portais de teletransporte como objetos 2D que serão parte do centro de pesquisa. 
-
-///// pegar imagens dos mapas e onde vai ficar cada obj
-//// pegar img dos personagens
-
-* Personagens: Estes são os elementos dinâmicos do jogo e que podem percorrer o mapa e colidir/interagir com outros objetos/personagens do mapa. A quantidade de objetos do tipo personagem pode váriar de 5 a 10 por partida. Há 4 variações de objetos do tipo personagem, sendo eles: Bola de pelos (gato malhado), Sombra (gato preto), Ronronante (gato amarelo) e Cachorro (cachorro caramelo). Cada um desses personagens possui uma habilidade especial (consultar GDD para mais informações sobre habilidades).
+* Personagens: Estes são os elementos dinâmicos do jogo e que podem percorrer o mapa e colidir/interagir com outros objetos/personagens do mapa. A quantidade de objetos do tipo personagem pode váriar de 5 a 10 por partida. Há 6 variações de objetos do tipo personagem, sendo eles: Bola de pelos (gato malhado), Sombra (gato preto), Ronronante (gato amarelo), Sargento Canis (cachorro marrom), Estrela (cachorro branco) e Brutus (cachorro cinza). Cada um desses personagens possui uma habilidade especial (consultar GDD para mais informações sobre habilidades e design de personagens).
 
 # Detecção de colisão
+
+As áreas de colisão do Mapa estão representadas nas imagens abaixo, sendo as àreas em vermelho representando os objs do mapa e as áreas em verde representando paredes.
+![](https://drive.google.com/file/d/1uFHcO_SKsCUp47qccBL4YghfBXdHJyB_/view?usp=sharing)
+![](https://drive.google.com/file/d/1TTkEtJspV4opxZ_4KqtKYexHVvjIrdFD/view?usp=sharing)
 
 # Lógica de Jogo
 O jogo "Cat-ch Me" é uma adaptação digital e divertida da brincadeira de pega-pega congelar, onde gatos hackers e cachorros vigilantes competem para determinar quem é o mestre da brincadeira. A lógica de jogo abrange várias áreas essenciais para garantir uma experiência envolvente e equilibrada para os jogadores. A implementação bem-sucedida desses elementos de lógica de jogo garantirá uma experiência envolvente e dinâmica para os jogadores, incentivando a competição e a colaboração enquanto exploram o mundo de "Cat-ch Me". Abaixo estão os principais aspectos da lógica de jogo:
