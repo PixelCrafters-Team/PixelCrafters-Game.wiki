@@ -53,3 +53,70 @@ Abaixo estão as funções atribuídas a cada membro do time:
 
 # Detecção de colisão
 
+# Lógica de Jogo
+O jogo "Cat-ch Me" é uma adaptação digital e divertida da brincadeira de pega-pega congelar, onde gatos hackers e cachorros vigilantes competem para determinar quem é o mestre da brincadeira. A lógica de jogo abrange várias áreas essenciais para garantir uma experiência envolvente e equilibrada para os jogadores. A implementação bem-sucedida desses elementos de lógica de jogo garantirá uma experiência envolvente e dinâmica para os jogadores, incentivando a competição e a colaboração enquanto exploram o mundo de "Cat-ch Me". Abaixo estão os principais aspectos da lógica de jogo:
+
+1. Sistema de Movimento
+* Os jogadores controlarão os personagens usando o teclado.
+* Os personagens serão capazes de se mover em todas as direções dentro do ambiente do jogo, utilizando animações fluídas para refletir os movimentos.
+
+2. Sistema de Congelamento e Descongelamento
+* Os cachorros vigilantes terão a capacidade de congelar os gatos hackers, enquanto os gatos poderão descongelar seus companheiros de equipe.
+* Os personagens congelados serão temporariamente imobilizados e incapazes de se mover até serem descongelados.
+* Um temporizador será implementado para controlar a duração do congelamento, garantindo uma jogabilidade equilibrada.
+
+3. Sistema de Pontuação e Condições de Vitória
+* Os jogadores receberão pontos com base em várias ações, como congelar oponentes, descongelar aliados ou alcançar objetivos específicos em cada nível.
+* A vitória é conquistada se os jogadores do time dos Gatos conseguirem manter posse do objeto-chave, chamado Osso Quântico, até o término do tempo estipulado e nenhum membro do time estiver congelado, eles vencem. Por outro lado, se os jogadores do time dos Cachorros conseguirem capturar todos os Gatos e recuperar o Osso Quântico antes do fim do tempo, eles ganham a partida.
+* O progresso e as pontuações dos jogadores serão exibidos em um HUD (Heads-Up Display) durante o jogo.
+
+4. Habilidades Únicas dos Personagens
+* Cada lado (gatos hackers e cachorros vigilantes) terá habilidades únicas que refletem suas características e objetivos no jogo.
+* As habilidades dos personagens serão projetadas para equilibrar a jogabilidade e incentivar estratégias diferentes para cada equipe.
+* Um sistema de recarga será implementado para garantir que as habilidades dos personagens não sejam usadas excessivamente.
+
+5. Obstáculos e Interatividade
+* O ambiente do jogo estará repleto de obstáculos, como paredes, e outros elementos de cenário que os jogadores deverão contornar ou usar a seu favor.
+* Elementos interativos, como portais que abrem atalhos, serão incorporados para adicionar profundidade à jogabilidade.
+
+6. Balanceamento de Jogabilidade
+* O jogo será testado extensivamente para garantir que a jogabilidade seja equilibrada e justa para ambas as equipes.
+* A dificuldade aumentará progressivamente à medida que os jogadores avançam nos níveis, proporcionando um desafio crescente.
+
+# Terrenos e configurações de cena
+A criação dos terrenos e configurações de cena desempenha um papel fundamental na construção do mundo do jogo "Cat-ch Me" e na definição dos desafios enfrentados pelos jogadores. Nesta seção do TDD, detalharemos os diferentes ambientes do jogo, desde o altamente protegido Centro de Pesquisa até a pacífica, mas potencialmente perigosa, Praça Central. Cada cena será cuidadosamente projetada e configurada para oferecer uma experiência imersiva e envolvente, enquanto os jogadores exploram e competem pela posse do artefato crucial, o Osso Quântico. Vamos agora examinar em detalhes os terrenos e configurações de cena para cada localização no jogo.
+
+1. Centro de Pesquisa
+* O Centro de Pesquisa será representado por uma cena específica, que incluirá laboratórios, corredores, salas de controle e outras áreas relacionadas à alta tecnologia.
+* Os terrenos dentro do Centro de Pesquisa serão projetados com elementos futuristas, como pisos metálicos e equipamentos científicos.
+* Serão adicionados obstáculos como barreiras de segurança, portas eletrônicas e áreas restritas para aumentar a sensação de proteção e segredo em torno do local.
+
+2. Praça Central
+* A Praça Central será representada por outra cena, com um ambiente mais aberto e natural, incluindo árvores, bancos, fontes de água e áreas de lazer.
+* Os terrenos na Praça Central serão projetados com elementos urbanos e naturais, como calçadas, grama, canteiros de flores e áreas pavimentadas.
+* Serão adicionados obstáculos como bancos, árvores e fontes de água, que podem ser utilizados tanto como abrigo quanto como obstáculos a serem contornados durante o jogo.
+
+3. Integração de Terrenos e Configurações de Cena:
+* Cada cena será projetada e configurada utilizando o editor de mapa da Godot Engine, garantindo uma disposição coesa e lógica dos terrenos e elementos de cena.
+* A transição entre as cenas do Centro de Pesquisa e da Praça Central será suave, proporcionando uma experiência contínua aos jogadores enquanto exploram os diferentes ambientes do jogo.
+
+4. Detalhes de Cenário e Interatividade
+* Detalhes visuais serão adicionados às cenas para enriquecer o ambiente e tornar a experiência mais imersiva, incluindo efeitos de partículas, iluminação dinâmica e animações de fundo.
+* Elementos interativos, como portais que abrem atalhos, serão implementados para aumentar a interatividade e o envolvimento dos jogadores com o mundo do jogo.
+
+# Efeitos Visuais
+Os efeitos visuais desempenham um papel essencial na criação da atmosfera e na imersão dos jogadores no mundo vibrante e dinâmico de "Cat-ch Me". Nesta seção do TDD, exploraremos os diversos efeitos visuais que serão implementados para realçar a experiência de jogo e torná-la mais cativante para os jogadores. Desde efeitos de partículas que adicionam detalhes dinâmicos ao ambiente até animações que destacam as habilidades únicas dos personagens, cada elemento visual foi cuidadosamente planejado para oferecer uma experiência visualmente deslumbrante. Vamos agora examinar em detalhes os efeitos visuais que serão incorporados ao jogo.
+
+1. Efeitos de Habilidades dos Personagens
+* Cada habilidade especial dos personagens será acompanhada por efeitos visuais distintos para tornar suas ações mais visíveis e impactantes.
+* Por exemplo, ao utilizar a habilidade de teletransporte, o personagem poderá ser envolvido em um efeito de partículas brilhantes ou desaparecer em uma nuvem de fumaça antes de reaparecer em outro local
+
+2 .Iluminação Dinâmica
+* A iluminação das cenas será ajustada dinamicamente para refletir as condições de jogo, como mudanças no clima ou ações dos jogadores.
+* Efeitos de luz serão utilizados para destacar áreas importantes, como o artefato Osso Quântico no Centro de Pesquisa ou pontos de interesse na Praça Central.
+
+3. Transições de Cena
+* Transições suaves entre cenas serão implementadas, utilizando efeitos visuais como fades, dissolves ou animações de transição para manter a fluidez da jogabilidade e a imersão dos jogadores.
+
+4. Feedback Visual de Ações do Jogador
+* Efeitos visuais serão utilizados para fornecer feedback imediato das ações dos jogadores, como flashes de luz ao acertar um oponente ou indicadores de habilidades recarregadas.
