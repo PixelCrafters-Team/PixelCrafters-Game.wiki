@@ -48,9 +48,10 @@ Abaixo estão as funções atribuídas a cada membro do time:
 
 # Detecção de colisão
 
-As áreas de colisão do Mapa estão representadas nas imagens abaixo, sendo as àreas em vermelho representando os objs do mapa e as áreas em verde representando paredes.
-![](https://drive.google.com/file/d/1uFHcO_SKsCUp47qccBL4YghfBXdHJyB_/view?usp=sharing)
-![](https://drive.google.com/file/d/1TTkEtJspV4opxZ_4KqtKYexHVvjIrdFD/view?usp=sharing)
+As áreas de colisão do Mapa estão representadas nas imagens abaixo, sendo as àreas em vermelho representando os objetos do mapa e as áreas em verde representando paredes.
+![Pixel Crafters (1)](https://github.com/PixelCrafters-Team/PixelCrafters-Game/assets/53908180/6ea01fda-b984-4690-baed-df68af9c0064)
+![Pixel Crafters](https://github.com/PixelCrafters-Team/PixelCrafters-Game/assets/53908180/61b22bd5-e444-4396-a521-28bd38198064)
+
 
 # Lógica de Jogo
 O jogo "Cat-ch Me" é uma adaptação digital e divertida da brincadeira de pega-pega congelar, onde gatos hackers e cachorros vigilantes competem para determinar quem é o mestre da brincadeira. A lógica de jogo abrange várias áreas essenciais para garantir uma experiência envolvente e equilibrada para os jogadores. A implementação bem-sucedida desses elementos de lógica de jogo garantirá uma experiência envolvente e dinâmica para os jogadores, incentivando a competição e a colaboração enquanto exploram o mundo de "Cat-ch Me". Abaixo estão os principais aspectos da lógica de jogo:
