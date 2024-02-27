@@ -153,10 +153,12 @@ Iterações:
 As iterações no desenvolvimento do jogo "CAT-me" são períodos de trabalho onde as equipes se concentram em completar um conjunto específico de tarefas para alcançar objetivos pré-definidos. Essas iterações são fundamentais para o progresso contínuo do projeto e para garantir que cada aspecto do jogo seja desenvolvido de forma eficiente e com alta qualidade. 
 
 1. Preparação Inicial
+
 1.1 Objetivos:
 *Configurar o ambiente de desenvolvimento.
 *Estabelecer a estrutura do projeto na Godot Engine.
 *Realizar reuniões iniciais para definir papéis e responsabilidades da equipe.
+
 1.2 Tarefas:
 *Configurar o repositório do projeto no GitHub.
 *Instalar e configurar as ferramentas de desenvolvimento, incluindo a Godot Engine e o Visual Studio Code.
@@ -164,10 +166,12 @@ As iterações no desenvolvimento do jogo "CAT-me" são períodos de trabalho on
 *Realizar reuniões de equipe para discutir o escopo do projeto e definir metas para as próximas iterações.
 
 2. Desenvolvimento de Mecânicas Básicas
+
 2.1 Objetivos:
 * Implementar as mecânicas de movimento básicas dos personagens.
 * Estabelecer interações básicas entre os personagens e o ambiente.
 * Desenvolver o sistema de habilidades especiais dos personagens.
+
 2.2 Tarefas:
 * Implementar o movimento dos personagens usando a física da Godot Engine.
 * Configurar colisões básicas entre os personagens e os obstáculos do ambiente.
@@ -175,10 +179,12 @@ As iterações no desenvolvimento do jogo "CAT-me" são períodos de trabalho on
 * Testar e ajustar as mecânicas de movimento e habilidades para garantir jogabilidade fluida.
 
 3. Construção do Ambiente e Níveis Iniciais
+
 3.1 Objetivos:
 * Criar os primeiros ambientes e níveis do jogo.
 * Integrar os elementos de cenário e os objetos interativos.
 * Testar a progressão e a dificuldade dos níveis iniciais.
+
 3.2 Tarefas:
 * Projetar e construir os ambientes iniciais, como a praça central e centro de pesquisa.
 * Adicionar obstáculos, plataformas e objetos interativos aos níveis.
@@ -186,10 +192,12 @@ As iterações no desenvolvimento do jogo "CAT-me" são períodos de trabalho on
 * Realizar testes de jogabilidade para avaliar a progressão e a dificuldade dos níveis.
 
 4. Polimento e Refinamento
+
 4.1 Objetivos:
 * Polir gráficos, animações e efeitos sonoros.
 * Corrigir bugs e problemas de desempenho identificados nos testes anteriores.
 * Ajustar a jogabilidade com base no feedback dos testadores.
+
 4.2 Tarefas:
 * Refinar as animações de movimento dos personagens.
 * Ajustar os elementos de cenário e os objetos interativos para garantir uma experiência imersiva.
@@ -197,10 +205,12 @@ As iterações no desenvolvimento do jogo "CAT-me" são períodos de trabalho on
 * Incorporar feedback dos testadores para aprimorar a jogabilidade e a diversão.
 
 5. Finalização e Lançamento
+
 5.1 Objetivos
 * Preparar o jogo para lançamento.
 * Criar materiais promocionais e de marketing.
 * Realizar testes finais e correções antes do lançamento oficial.
+
 5.2 Tarefas:
 * Preparar builds finais do jogo para as plataformas desejadas.
 * Criar trailers, capturas de tela e outros materiais promocionais.
