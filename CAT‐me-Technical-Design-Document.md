@@ -122,3 +122,85 @@ Os efeitos visuais desempenham um papel essencial na criação da atmosfera e na
 
 4. Feedback Visual de Ações do Jogador
 * Efeitos visuais serão utilizados para fornecer feedback imediato das ações dos jogadores, como flashes de luz ao acertar um oponente ou indicadores de habilidades recarregadas.
+
+
+# Física do Jogo
+A física desempenha um papel fundamental no jogo "CAT-me", fornecendo interações realistas entre os elementos do ambiente e os personagens. Em "CAT-me", será proporcionado uma experiência de jogo autêntica.Abaixo estão os principais aspectos da física implementada no jogo:
+
+1. Movimento e Colisões:
+
+* A movimentação dos personagens, tanto os Gatinhos Hackers quanto os Cachorros Vigilantes da Rede, é governada por um sistema de física preciso, proporcionando uma sensação fluida e responsiva durante a jogabilidade.
+* As colisões entre os personagens e os obstáculos no ambiente são calculadas de acordo com as leis da física, garantindo que as interações sejam realistas e previsíveis.
+
+2. Impulso:
+* Os personagens podem receber impulso de várias fontes, como habilidades especiais ou interações com objetos do ambiente. Esses impulsos são calculados com base na física do jogo para garantir um comportamento consistente e crível.
+
+3. Interação com Objetos do Ambiente:
+* Os personagens podem interagir com objetos no ambiente, como alavancas e interruptores. Essas interações são baseadas em simulações físicas, permitindo que os jogadores resolvam quebra-cabeças e superem obstáculos de maneiras criativas.
+* Os objetos do ambiente também podem reagir ao contato dos personagens, movendo-se ou ativando mecanismos conforme as leis da física.
+
+4. Simulação de Movimento de Massa:
+* Os personagens e objetos do jogo têm massa simulada, afetando sua inércia e resistência ao movimento. Isso adiciona uma camada extra de realismo ao movimento e às colisões, proporcionando uma experiência de jogo mais imersiva.
+* A física da massa também influencia a dinâmica dos quebra-cabeças e desafios do jogo, exigindo que os jogadores considerem o peso e a força dos objetos ao resolver problemas.
+
+5. Efeitos Visuais e Sonoros:
+A física do jogo também contribui para os efeitos visuais e sonoros, como partículas de poeira ao colidir com o chão, destroços voando após uma explosão ou sons de impacto quando os personagens interagem com objetos.
+* Esses efeitos são sincronizados com as simulações físicas do jogo, adicionando imersão e feedback sensorial aos jogadores enquanto exploram o mundo do jogo.
+
+# Iterações
+Iterações:
+
+As iterações no desenvolvimento do jogo "CAT-me" são períodos de trabalho onde as equipes se concentram em completar um conjunto específico de tarefas para alcançar objetivos pré-definidos. Essas iterações são fundamentais para o progresso contínuo do projeto e para garantir que cada aspecto do jogo seja desenvolvido de forma eficiente e com alta qualidade. 
+
+1. Preparação Inicial
+1.1 Objetivos:
+*Configurar o ambiente de desenvolvimento.
+*Estabelecer a estrutura do projeto na Godot Engine.
+*Realizar reuniões iniciais para definir papéis e responsabilidades da equipe.
+1.2 Tarefas:
+*Configurar o repositório do projeto no GitHub.
+*Instalar e configurar as ferramentas de desenvolvimento, incluindo a Godot Engine e o Visual Studio Code.
+*Criar o esboço inicial do design de personagens e ambientes.
+*Realizar reuniões de equipe para discutir o escopo do projeto e definir metas para as próximas iterações.
+
+2. Desenvolvimento de Mecânicas Básicas
+2.1 Objetivos:
+* Implementar as mecânicas de movimento básicas dos personagens.
+* Estabelecer interações básicas entre os personagens e o ambiente.
+* Desenvolver o sistema de habilidades especiais dos personagens.
+2.2 Tarefas:
+* Implementar o movimento dos personagens usando a física da Godot Engine.
+* Configurar colisões básicas entre os personagens e os obstáculos do ambiente.
+* Desenvolver e integrar habilidades especiais para os Gatinhos Hackers e os Cachorros Vigilantes da Rede.
+* Testar e ajustar as mecânicas de movimento e habilidades para garantir jogabilidade fluida.
+
+3. Construção do Ambiente e Níveis Iniciais
+3.1 Objetivos:
+* Criar os primeiros ambientes e níveis do jogo.
+* Integrar os elementos de cenário e os objetos interativos.
+* Testar a progressão e a dificuldade dos níveis iniciais.
+3.2 Tarefas:
+* Projetar e construir os ambientes iniciais, como a praça central e centro de pesquisa.
+* Adicionar obstáculos, plataformas e objetos interativos aos níveis.
+* Configurar eventos e desafios nos níveis para manter os jogadores engajados.
+* Realizar testes de jogabilidade para avaliar a progressão e a dificuldade dos níveis.
+
+4. Polimento e Refinamento
+4.1 Objetivos:
+* Polir gráficos, animações e efeitos sonoros.
+* Corrigir bugs e problemas de desempenho identificados nos testes anteriores.
+* Ajustar a jogabilidade com base no feedback dos testadores.
+4.2 Tarefas:
+* Refinar as animações de movimento dos personagens.
+* Ajustar os elementos de cenário e os objetos interativos para garantir uma experiência imersiva.
+* Corrigir bugs e otimizar o desempenho do jogo em diferentes dispositivos.
+* Incorporar feedback dos testadores para aprimorar a jogabilidade e a diversão.
+
+5. Finalização e Lançamento
+5.1 Objetivos
+* Preparar o jogo para lançamento.
+* Criar materiais promocionais e de marketing.
+* Realizar testes finais e correções antes do lançamento oficial.
+5.2 Tarefas:
+* Preparar builds finais do jogo para as plataformas desejadas.
+* Criar trailers, capturas de tela e outros materiais promocionais.
