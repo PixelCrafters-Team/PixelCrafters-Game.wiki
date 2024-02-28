@@ -214,3 +214,6 @@ As iterações no desenvolvimento do jogo "CAT-me" são períodos de trabalho on
 5.2 Tarefas:
 * Preparar builds finais do jogo para as plataformas desejadas.
 * Criar trailers, capturas de tela e outros materiais promocionais.
+
+# Estrutura da Árvore do Jogo
+# Classificação de Gameplay
