@@ -216,4 +216,13 @@ As iterações no desenvolvimento do jogo "CAT-me" são períodos de trabalho on
 * Criar trailers, capturas de tela e outros materiais promocionais.
 
 # Estrutura da Árvore do Jogo
+
+![estrutura da arvore](https://github.com/PixelCrafters-Team/PixelCrafters-Game/assets/53908180/8d8aaf9b-8363-45fa-ac16-0a7d3d417f58)
+
 # Classificação de Gameplay
+
+* Gênero: Ação, Multiplayer
+* Mecânica de Jogo: Corrida, Perseguição
+* Por Temporalidade: Multiplayer
+* Público-Alvo: Juvenil, Familiar
+* Complexidade: Casual
