@@ -241,3 +241,35 @@ No jogo "CAT-me", a rede de áudio desempenha um papel significativo na criaçã
 3. Integração com Mecânicas do Jogo:
 * Feedback Sonoro: Uso de efeitos sonoros para fornecer feedback imediato das ações dos jogadores, como movimentos, interações e eventos importantes.
 * Ambientação: Integração de trilhas sonoras e efeitos sonoros para criar uma atmosfera imersiva que complementa as mecânicas e a temática do jogo.
+
+# Plataforma e Requirimentos
+
+Requisitos Mínimos:
+
+* Sistema Operacional: Windows 7 SP1+, macOS 10.12+, Ubuntu 16.04+ ou uma distribuição Linux equivalente
+* Processador: Processador Dual Core de 1.6 GHz
+* Memória: 1 GB de RAM
+* Gráficos: Placa de vídeo com suporte a OpenGL ES 3.0
+* Armazenamento: 250 MB de espaço disponível em disco
+* Conexão à Internet: Conexão de banda larga
+
+Requisitos Recomendados:
+
+* Sistema Operacional: Windows 10, macOS 10.15+
+* Processador: Processador Quad Core de 2.0 GHz
+* Memória: 2 GB de RAM
+* Gráficos: Placa de vídeo dedicada com suporte a OpenGL ES 3.0
+* Armazenamento: 500 MB de espaço disponível em disco
+* Conexão à Internet: Conexão de banda larga
+
+# Diagramas de Auto Nível para Ilustrar o Design do Software
+
+1. Diagrama de Implementação
+
+
+
+2.  Diagrama de caso de Uso
+
+![Pixel Crafters](https://github.com/PixelCrafters-Team/PixelCrafters-Game/assets/53908180/e0be5ed3-be14-4bdb-a81f-55a6765fb692)
+
+
