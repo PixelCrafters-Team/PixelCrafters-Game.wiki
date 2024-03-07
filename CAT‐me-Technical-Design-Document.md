@@ -231,13 +231,13 @@ As iterações no desenvolvimento do jogo "CAT-me" são períodos de trabalho on
 No jogo "CAT-me", a rede de áudio desempenha um papel significativo na criação de uma atmosfera imersiva e emocionante para os jogadores. A transmissão eficaz de efeitos sonoros, trilhas sonoras e feedbacks do jogo ainda é essencial para garantir uma experiência de jogo coesa e envolvente. Este tópico abordará a implementação da rede de áudio no jogo, incluindo a sincronização de áudio, otimização de rede e integração com as mecânicas do jogo.
 
 1. Sincronização de Áudio:
-1.1 Latência: Gerenciamento da latência de áudio para garantir que os efeitos sonoros e trilhas sonoras sejam reproduzidos de forma sincronizada e sem atrasos perceptíveis.
-1.2 Coerência: Sincronização adequada entre eventos de áudio e eventos de jogo para manter a coesão da experiência sonora e visual do jogo.
+* Latência: Gerenciamento da latência de áudio para garantir que os efeitos sonoros e trilhas sonoras sejam reproduzidos de forma sincronizada e sem atrasos perceptíveis.
+* Coerência: Sincronização adequada entre eventos de áudio e eventos de jogo para manter a coesão da experiência sonora e visual do jogo.
 
 2. Otimização de Rede de Áudio:
-2.1 Largura de Banda: Utilização eficiente da largura de banda de rede para transmitir dados de áudio sem sobrecarregar a conexão.
-2.2 Compressão de Dados: Implementação de técnicas de compressão de áudio para reduzir o tamanho dos dados transmitidos, sem comprometer a qualidade do som.
+* Largura de Banda: Utilização eficiente da largura de banda de rede para transmitir dados de áudio sem sobrecarregar a conexão.
+* Compressão de Dados: Implementação de técnicas de compressão de áudio para reduzir o tamanho dos dados transmitidos, sem comprometer a qualidade do som.
 
 3. Integração com Mecânicas do Jogo:
-3.1 Feedback Sonoro: Uso de efeitos sonoros para fornecer feedback imediato das ações dos jogadores, como movimentos, interações e eventos importantes.
-3.2 Ambientação: Integração de trilhas sonoras e efeitos sonoros para criar uma atmosfera imersiva que complementa as mecânicas e a temática do jogo.
+* Feedback Sonoro: Uso de efeitos sonoros para fornecer feedback imediato das ações dos jogadores, como movimentos, interações e eventos importantes.
+* Ambientação: Integração de trilhas sonoras e efeitos sonoros para criar uma atmosfera imersiva que complementa as mecânicas e a temática do jogo.
